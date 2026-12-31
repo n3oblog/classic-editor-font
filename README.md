@@ -25,16 +25,16 @@ This plugin solves the issue by injecting the standard WordPress admin sans-seri
 
 ## Changelog
 
-### 1.0.1
+### 1.1
 * Added explicit `line-height` (`1.75` for body text, `1.35` for headings) and `font-size` (`16px`) rules to fix cramped vertical spacing inside the editor `iframe`.
 
-### 1.0.0
+### 1.0
 * Initial release.
 
 ## Compatibility
 
 * **WordPress:** 7.0 and higher
-* **PHP:** 7.4 and higher
+* **PHP:** 8.0 and higher
 
 ## License
 
